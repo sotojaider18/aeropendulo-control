@@ -1,10 +1,14 @@
 # Control de posición angular de un aeropéndulo
 
-Dos hélices aplican empuje a un brazo que gira alrededor de un eje. Un potenciómetro mide el ángulo del brazo. En el laboratorio de Control I de la Universidad Distrital Francisco José de Caldas comparamos controladores PI ajustados por lugar de las raíces con realimentación de estados y observador. El reto fue seguir referencias entre 30° y 150° en un sistema cuya dinámica cambia con la inclinación.
+Dos hélices aplican empuje a un brazo que gira alrededor de un eje. Un potenciómetro mide el ángulo del brazo. En el laboratorio de Control I de la Universidad Distrital Francisco José de Caldas estudiamos el seguimiento angular con controladores PI ajustados por lugar de las raíces y exploramos la realimentación de estados. El reto fue seguir referencias entre 30° y 150° en un sistema cuya dinámica cambia con la inclinación.
 
 [Ver el informe experimental](docs/informe-final.pdf) · [Consultar los resultados en CSV](resultados/desempeno.csv)
 
 <img src="docs/montaje.jpg" alt="Montaje del aeropéndulo de dos actuadores en el laboratorio" width="245">
+
+## Realimentación de estados
+
+En el segundo parcial ensayamos la realimentación de estados sin observador. Identificamos un polo positivo en el sistema estudiado y con esa implementación no conseguimos estabilizar el brazo. Después probamos un diseño con observador que tampoco conseguimos hacer funcionar en el prototipo. El script de cálculo del observador documenta esa etapa del diseño.
 
 ## Ensayos de posición
 
