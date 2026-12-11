@@ -1,0 +1,9 @@
+slprj/
+*_ert_rtw/
+*.slxc
+*.asv
+*.bin
+*.elf
+*.map
+*.o
+*.crdownload
